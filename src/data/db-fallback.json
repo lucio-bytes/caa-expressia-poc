@@ -1,0 +1,90 @@
+{
+  "guias": [
+    {
+      "id": "11111111-1111-1111-1111-111111111111",
+      "nome": "Sentimentos",
+      "icone": "Smile",
+      "ordem": 0,
+      "created_at": "2026-05-30T12:59:17.755Z"
+    },
+    {
+      "id": "22222222-2222-2222-2222-222222222222",
+      "nome": "Alimentação",
+      "icone": "Utensils",
+      "ordem": 1,
+      "created_at": "2026-05-30T12:59:17.755Z"
+    },
+    {
+      "id": "33333333-3333-3333-3333-333333333333",
+      "nome": "Ações",
+      "icone": "Accessibility",
+      "ordem": 2,
+      "created_at": "2026-05-30T12:59:17.755Z"
+    }
+  ],
+  "botoes": [
+    {
+      "id": "b1-1111",
+      "guia_id": "11111111-1111-1111-1111-111111111111",
+      "texto": "Estou feliz",
+      "url_imagem": "/mock-images/feliz.png",
+      "url_audio": "/mock-audios/feliz.mp3",
+      "ordem": 0,
+      "created_at": "2026-05-30T12:59:17.755Z"
+    },
+    {
+      "id": "b1-2222",
+      "guia_id": "11111111-1111-1111-1111-111111111111",
+      "texto": "Estou triste",
+      "url_imagem": "/mock-images/triste.png",
+      "url_audio": "/mock-audios/triste.mp3",
+      "ordem": 1,
+      "created_at": "2026-05-30T12:59:17.755Z"
+    },
+    {
+      "id": "b2-1111",
+      "guia_id": "22222222-2222-2222-2222-222222222222",
+      "texto": "Quero água",
+      "url_imagem": "/mock-images/agua.png",
+      "url_audio": "/mock-audios/agua.mp3",
+      "ordem": 0,
+      "created_at": "2026-05-30T12:59:17.755Z"
+    },
+    {
+      "id": "b2-2222",
+      "guia_id": "22222222-2222-2222-2222-222222222222",
+      "texto": "Quero comer banana",
+      "url_imagem": "/mock-images/banana.png",
+      "url_audio": "/mock-audios/banana.mp3",
+      "ordem": 1,
+      "created_at": "2026-05-30T12:59:17.755Z"
+    },
+    {
+      "id": "b3-1111",
+      "guia_id": "33333333-3333-3333-3333-333333333333",
+      "texto": "Quero brincar",
+      "url_imagem": "/mock-images/brincar.png",
+      "url_audio": "/mock-audios/brincar.mp3",
+      "ordem": 0,
+      "created_at": "2026-05-30T12:59:17.755Z"
+    },
+    {
+      "id": "b3-2222",
+      "guia_id": "33333333-3333-3333-3333-333333333333",
+      "texto": "Quero ir ao banheiro",
+      "url_imagem": "/mock-images/banheiro.png",
+      "url_audio": "/mock-audios/banheiro.mp3",
+      "ordem": 1,
+      "created_at": "2026-05-30T12:59:17.755Z"
+    },
+    {
+      "id": "7a05ec7b-5e06-4904-9157-6e68ebaaf468",
+      "guia_id": "33333333-3333-3333-3333-333333333333",
+      "texto": "Quero água",
+      "url_imagem": "/uploads/imagens/img-1780146001564-2ji2x2.webp",
+      "url_audio": "/uploads/audios/audio-1780146001567-jrgxoj.wav",
+      "ordem": 2,
+      "created_at": "2026-05-30T13:00:01.569Z"
+    }
+  ]
+}

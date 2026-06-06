@@ -1,0 +1,32 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Guia {
+  id         String   @id @default(uuid()) @db.Uuid
+  nome       String
+  icone      String
+  ordem      Int      @default(0)
+  created_at DateTime @default(now())
+  botoes     Botao[]
+
+  @@map("guias")
+}
+
+model Botao {
+  id         String   @id @default(uuid()) @db.Uuid
+  guia_id    String   @db.Uuid
+  texto      String
+  url_imagem String
+  url_audio  String
+  ordem      Int      @default(0)
+  created_at DateTime @default(now())
+  guia       Guia     @relation(fields: [guia_id], references: [id], onDelete: Cascade)
+
+  @@map("botoes")
+}
